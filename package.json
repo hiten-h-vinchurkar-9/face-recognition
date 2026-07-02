@@ -1,0 +1,21 @@
+{
+  "name": "face-auth-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for face-based registration and login. Creates 128-d face embeddings on the CPU using face-api.js (TensorFlow.js).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "download-models": "node scripts/download-models.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.17.0",
+    "@vladmandic/face-api": "^1.7.13",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
